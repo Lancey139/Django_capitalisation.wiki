@@ -20,3 +20,17 @@ Pour initialiser un projet Django, il faut se rendre dans le workspace et lancer
 
 ## Lancer le serveur Django en mode developpement
 
+Pour lancer le serveur Django en phase de dev, utiliser la commande suivante après s'être rendu dans le workspace:
+`python manage.py runserver`
+
+Le serveur tournera en permanence et, lorsque des sources sont modifiées, elles sont prises en compte dynamiquement dans le serveur.
+
+## Créer une application
+
+Une web app Django se compose de plusieurs applications (celles-ci doivent être les plus modulaires possibles).
+Une application est créée en lançant la commande suivante:
+`python manage.py startapp nom_app`
+
+Cette commande va créer, dans chacune des apps ou une migration est nécessaire, un script de migration dans le package migration.
+
+Les apps sont au même niveau que le répertoire projet et doivent être ajoutées dans le fichier _settings.py_ du projet pour être prises en compte.
