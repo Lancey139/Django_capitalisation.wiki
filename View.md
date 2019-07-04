@@ -18,6 +18,14 @@ Créer une fonction prenant en paramètre request et retournant un code HTML (Ht
 # Via une classe
 L'avantage des vues via les classes c'est qu'il en existe plein déjà prêtes dans Django; Elles sont disponibles [ici](http://goo.gl/RE8ric).
 
+Ecrire des vues sous forme de classe permet donc d’hériter de template déjà fait .
+Par exemple le code suivant permet de créer une vue qui va lister l'ensemble des éléments d'un model ( ici Game)
+Attention toutefois, le html associé doit toujours être créer sous le nom de model_list.html il prend en input un object_list.
+
+`class AllGameList(ListView):`
+    `model = Game`
+
+
 # Les fonctionnalités Django utiles dans les views
 
 ## get_object_or_404
