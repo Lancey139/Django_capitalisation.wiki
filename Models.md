@@ -21,5 +21,4 @@ Pour effectuer la migration de la base sur toutes les apps, on tape )
 Afin que les objets apparaissent de manière plus explicite dans le site, il faut ajouter le __str__ dans tous les models de données.
 
 ## Gestion des liens en Data Bases
-Liens entre les modèles dans la database sont gérés de 3 manières:
-* Défini via l'instruction _ForeignKey_ : Le 
+Liens entre les modèles dans la database sont expliqués au lien [suivant](https://docs.djangoproject.com/fr/2.2/topics/db/aggregation/).
